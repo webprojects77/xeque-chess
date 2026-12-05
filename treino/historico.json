@@ -979,5 +979,20 @@
    "score": 0.5
   },
   "aceito": false
+ },
+ {
+  "quando": "2026-12-05T09:26:18.880Z",
+  "geracao": 6,
+  "posicoes": 80000,
+  "erroAntes": 0.00901,
+  "erroDepois": 0.00898,
+  "partidas": {
+   "v": 125,
+   "e": 70,
+   "d": 105,
+   "score": 0.5333333333333333,
+   "alfa": 0.5
+  },
+  "aceito": true
  }
 ]
