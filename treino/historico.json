@@ -1148,5 +1148,20 @@
    "score": 0.5
   },
   "aceito": false
+ },
+ {
+  "quando": "2026-12-10T19:58:20.026Z",
+  "geracao": 6,
+  "posicoes": 80000,
+  "erroAntes": 0.00875,
+  "erroDepois": 0.00872,
+  "partidas": {
+   "v": 111,
+   "e": 85,
+   "d": 104,
+   "score": 0.5116666666666667,
+   "alfa": 0.5
+  },
+  "aceito": false
  }
 ]
