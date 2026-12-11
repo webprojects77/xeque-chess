@@ -1163,5 +1163,19 @@
    "alfa": 0.5
   },
   "aceito": false
+ },
+ {
+  "quando": "2026-12-11T12:14:41.639Z",
+  "geracao": 6,
+  "posicoes": 80000,
+  "erroAntes": 0.00909,
+  "erroDepois": 0.00908,
+  "partidas": {
+   "v": 0,
+   "e": 0,
+   "d": 0,
+   "score": 0.5
+  },
+  "aceito": false
  }
 ]
