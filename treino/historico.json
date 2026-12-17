@@ -1332,5 +1332,19 @@
    "score": 0.5
   },
   "aceito": false
+ },
+ {
+  "quando": "2026-12-17T23:25:56.135Z",
+  "geracao": 6,
+  "posicoes": 80000,
+  "erroAntes": 0.00912,
+  "erroDepois": 0.00911,
+  "partidas": {
+   "v": 0,
+   "e": 0,
+   "d": 0,
+   "score": 0.5
+  },
+  "aceito": false
  }
 ]
