@@ -1827,5 +1827,19 @@
    "score": 0.5
   },
   "aceito": false
+ },
+ {
+  "quando": "2026-12-28T12:57:28.055Z",
+  "geracao": 8,
+  "posicoes": 80000,
+  "erroAntes": 0.00876,
+  "erroDepois": 0.00875,
+  "partidas": {
+   "v": 0,
+   "e": 0,
+   "d": 0,
+   "score": 0.5
+  },
+  "aceito": false
  }
 ]
