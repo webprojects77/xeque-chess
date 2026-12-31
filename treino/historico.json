@@ -1941,5 +1941,19 @@
    "score": 0.5
   },
   "aceito": false
+ },
+ {
+  "quando": "2026-12-31T07:44:33.470Z",
+  "geracao": 8,
+  "posicoes": 80000,
+  "erroAntes": 0.00872,
+  "erroDepois": 0.00872,
+  "partidas": {
+   "v": 0,
+   "e": 0,
+   "d": 0,
+   "score": 0.5
+  },
+  "aceito": false
  }
 ]
