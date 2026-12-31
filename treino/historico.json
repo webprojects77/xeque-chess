@@ -1955,5 +1955,19 @@
    "score": 0.5
   },
   "aceito": false
+ },
+ {
+  "quando": "2026-12-31T18:36:00.307Z",
+  "geracao": 8,
+  "posicoes": 80000,
+  "erroAntes": 0.00918,
+  "erroDepois": 0.00918,
+  "partidas": {
+   "v": 0,
+   "e": 0,
+   "d": 0,
+   "score": 0.5
+  },
+  "aceito": false
  }
 ]
