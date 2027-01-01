@@ -1969,5 +1969,19 @@
    "score": 0.5
   },
   "aceito": false
+ },
+ {
+  "quando": "2027-01-01T00:46:35.968Z",
+  "geracao": 8,
+  "posicoes": 80000,
+  "erroAntes": 0.00912,
+  "erroDepois": 0.0091,
+  "partidas": {
+   "v": 0,
+   "e": 0,
+   "d": 0,
+   "score": 0.5
+  },
+  "aceito": false
  }
 ]
