@@ -1997,5 +1997,19 @@
    "score": 0.5
   },
   "aceito": false
+ },
+ {
+  "quando": "2027-01-01T18:49:57.181Z",
+  "geracao": 8,
+  "posicoes": 80000,
+  "erroAntes": 0.00885,
+  "erroDepois": 0.00884,
+  "partidas": {
+   "v": 0,
+   "e": 0,
+   "d": 0,
+   "score": 0.5
+  },
+  "aceito": false
  }
 ]
