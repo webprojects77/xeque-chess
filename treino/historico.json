@@ -2025,5 +2025,19 @@
    "score": 0.5
   },
   "aceito": false
+ },
+ {
+  "quando": "2027-01-02T07:56:36.215Z",
+  "geracao": 8,
+  "posicoes": 80000,
+  "erroAntes": 0.00907,
+  "erroDepois": 0.00906,
+  "partidas": {
+   "v": 0,
+   "e": 0,
+   "d": 0,
+   "score": 0.5
+  },
+  "aceito": false
  }
 ]
